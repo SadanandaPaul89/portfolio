@@ -217,6 +217,29 @@ a:hover .arr{transform:translate(2px,-2px)}
 .ach-item{display:flex;gap:18px;align-items:baseline;padding:18px 6px;border-bottom:1.5px solid rgba(22,19,15,.12);font-size:16.5px;font-weight:500;line-height:24px;color:#221C14}
 .ach-item::before{content:"✦";color:var(--orange);font-size:14px;flex:0 0 auto}
 
+/* ---------- published CVEs ---------- */
+.cves{background:#fff;padding:14vh 4vw}
+.cve-intro{max-width:760px;margin:0 auto 6vh;text-align:center;font-family:var(--font-body);font-size:16.5px;line-height:27px;color:#4A443E}
+.cve-grid{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.cve-card{display:flex;flex-direction:column;gap:10px;background:var(--beige);border:1.5px solid #EDE6DA;border-radius:16px;padding:28px;transition:transform .45s var(--ease)}
+.cve-card:hover{transform:translateY(-6px)}
+.cve-top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.cve-sev{font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;border-radius:999px;padding:6px 12px;color:#fff;white-space:nowrap}
+.sev-critical{background:#B3261E}
+.sev-high{background:var(--orange)}
+.sev-medium{background:#E0A800;color:#16130F}
+.cve-date{font-size:12px;font-weight:600;color:var(--taupe);white-space:nowrap}
+.cve-id{font-size:clamp(24px,2.2vw,30px);font-weight:700;letter-spacing:-.02em;line-height:1.1;color:#14100B;margin-top:8px;overflow-wrap:anywhere}
+.cve-product{font-size:15.5px;font-weight:600;color:var(--caramel)}
+.cve-flaw{font-family:var(--font-body);font-size:15px;line-height:23px;color:#221C14}
+.cve-meta{display:flex;flex-direction:column;gap:6px;margin:6px 0 4px;padding-top:12px;border-top:1.5px solid rgba(22,19,15,.12)}
+.cve-meta div{display:flex;justify-content:space-between;gap:12px;font-size:13.5px}
+.cve-meta dt{font-weight:600;color:var(--taupe)}
+.cve-meta dd{font-weight:600;color:#14100B;text-align:right}
+.cve-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:8px}
+.cve-links a{font-size:13px;font-weight:600;color:#16130F;border:1.5px solid rgba(22,19,15,.2);border-radius:999px;padding:8px 14px;transition:all .3s ease}
+.cve-links a:hover{border-color:var(--orange);background:var(--orange);color:#fff}
+
 /* ---------- mashup verge ---------- */
 .mashup{background:#0A0806;color:#F5EFE4;padding:14vh 4vw 16vh;overflow:hidden;position:relative}
 .mashup-head{display:grid;grid-template-columns:auto 1fr;gap:48px;align-items:center;max-width:1120px;margin:0 auto 8vh}
@@ -298,6 +321,7 @@ a:hover .arr{transform:translate(2px,-2px)}
   .p4{right:6%;top:36%}.p5{left:2%;top:52%}.p6{right:2%;top:60%}
   .p7{left:8%;top:74%}.p8{right:8%;top:82%}
   .mashup-head{gap:32px}
+  .cve-grid{grid-template-columns:1fr;max-width:620px}
   .mashup .vinyl{width:180px}
 }
 @media (max-width:640px){
@@ -329,6 +353,9 @@ a:hover .arr{transform:translate(2px,-2px)}
   .btn-orange{margin-top:3vh}
   .experience{padding:9vh 5vw}
   .achievements{padding:4vh 5vw 9vh}
+  .cves{padding:9vh 5vw}
+  .cve-card{padding:24px}
+  .cve-card:hover{transform:none}
   .mashup{padding:9vh 5vw 10vh}
   .section-sub{margin-bottom:4vh}
   .archive-sticky{position:relative;height:auto;padding:0 5vw}

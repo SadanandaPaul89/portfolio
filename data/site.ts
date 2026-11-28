@@ -19,9 +19,9 @@ export const site = {
     "Creator — Mashup Verge",
   ],
   location: "Chennai, India",
-  email: "sadanandapaul321@gmail.com",
+  email: "connect@sadananda.dev",
   emailOfficial: "sadanandapaulofficial@gmail.com",
-  url: process.env.NEXT_PUBLIC_SITE_URL || "https://sadanandapaul.dev",
+  url: process.env.NEXT_PUBLIC_SITE_URL || "https://sadananda.dev",
   description:
     "Sadananda Paul is a third-year B.Tech CSE (Cybersecurity) student at SRM Ramapuram (CGPA 9.49), backend developer and product builder. Senior Developer Intern at Looklist (UK), President of the Algorand Blockchain Club at SRM, first-named inventor on Indian patent IN202641112818 A, and the creator behind Mashup Verge.",
   github: "https://github.com/SadanandaPaul89",
@@ -126,7 +126,7 @@ export const projects = [
     name: "Vulnerability Research",
     desc: "Structured audits of shipped open-source products in a private lab — fence tables, prior-disclosure checks, proof-of-concept verification and responsible private filing. The discipline: prove it on your own install, file it privately, claim only what's novel.",
     stack: ["Code Audit", "Lab Proofs", "Responsible Disclosure"],
-    href: "https://github.com/SadanandaPaul89",
+    href: "#cves",
     accent: "pc-sec",
     date: "2026",
   },
@@ -257,6 +257,7 @@ export const highlights = [
 ];
 
 export const achievements = [
+  "3 Published CVEs — VulnCheck CNA, Nov 2026 (CVE-2026-130587 · CVE-2026-130588 · CVE-2026-130589)",
   "First Prize — Numero Hack Hackathon, Texus 2025, SRM IST",
   "Special Mention + $300 — Avalanche Team1 Hackathon, Chennai",
   "Top 5000 Team — Build with India Hackathon",
@@ -264,6 +265,61 @@ export const achievements = [
   "Cisco CyberOps Associate (2024) · Cisco Cybersecurity Essentials (2024)",
   "Python Essentials — edX / IBM (2025) · Certified Cybersecurity Educator Professional (2025)",
   "Core Contributor — CyberCarnival 2026, SRM Ramapuram",
+];
+
+/**
+ * Published CVEs — discovered by Sadananda Paul, responsibly disclosed and
+ * published via VulnCheck (CNA) on 17 Nov 2026.
+ */
+export const cvesIntro =
+  "Discovered by Sadananda Paul through structured code audits of shipped open-source products, runtime-verified in a private lab before private filing — responsibly disclosed and published via VulnCheck (CNA).";
+
+export const cves = [
+  {
+    id: "CVE-2026-130587",
+    product: "OpenFunction",
+    flaw: "Privilege escalation via PodSpec",
+    affected: "OpenFunction ≤ 1.2.0",
+    cvss: "9.9",
+    cvss4: "9.4",
+    severity: "Critical",
+    published: "17 Nov 2026",
+    links: {
+      cve: "https://www.cve.org/CVERecord?id=CVE-2026-130587",
+      nvd: "https://nvd.nist.gov/vuln/detail/CVE-2026-130587",
+      ghsa: "https://github.com/advisories/GHSA-cf4j-fpjj-66h6",
+    },
+  },
+  {
+    id: "CVE-2026-130588",
+    product: "OpenFunction",
+    flaw: "NULL-pointer dereference denial of service",
+    affected: "OpenFunction ≤ 1.2.0",
+    cvss: "6.5",
+    cvss4: "7.1",
+    severity: "Medium",
+    published: "17 Nov 2026",
+    links: {
+      cve: "https://www.cve.org/CVERecord?id=CVE-2026-130588",
+      nvd: "https://nvd.nist.gov/vuln/detail/CVE-2026-130588",
+      ghsa: "https://github.com/advisories/GHSA-vj36-qjq6-9c4h",
+    },
+  },
+  {
+    id: "CVE-2026-130589",
+    product: "Emitter",
+    flaw: "Master key forgery",
+    affected: "Emitter ≤ 3.1",
+    cvss: "8.1",
+    cvss4: "8.6",
+    severity: "High",
+    published: "17 Nov 2026",
+    links: {
+      cve: "https://www.cve.org/CVERecord?id=CVE-2026-130589",
+      nvd: "https://nvd.nist.gov/vuln/detail/CVE-2026-130589",
+      ghsa: "https://github.com/advisories/GHSA-f5vm-843q-8fq7",
+    },
+  },
 ];
 
 /**

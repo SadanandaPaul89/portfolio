@@ -54,8 +54,7 @@ export default function ProjectsTabs() {
             key={p.id}
             className={`proj-card ${p.accent}`}
             href={p.href}
-            target="_blank"
-            rel="noopener noreferrer"
+            {...(p.href.startsWith("#") ? {} : { target: "_blank", rel: "noopener noreferrer" })}
           >
             <span className="pc-top">
               <span className="pc-kicker">{p.categoryLabel}</span>

@@ -4,7 +4,7 @@ import ProjectsTabs from "@/components/ProjectsTabs";
 import CarouselNav from "@/components/CarouselNav";
 import {
   site, stats, expertise, experience, leadership, toolkit,
-  highlights, achievements, mashupVerge, education,
+  highlights, achievements, cves, cvesIntro, mashupVerge, education,
 } from "@/data/site";
 
 function RollLink({ href, label, short, className = "" }: { href: string; label: string; short?: string; className?: string }) {
@@ -252,6 +252,40 @@ $ go build ./...
           <div className="ach-list">
             {achievements.map((a) => (
               <div key={a} className="ach-item" data-fade-up>{a}</div>
+            ))}
+          </div>
+        </section>
+
+        {/* ================= PUBLISHED CVEs ================= */}
+        <section className="cves anim-bg" id="cves" data-bg="#FFFFFF" aria-label="Published CVEs">
+          <h2 className="section-title split-lines">
+            <span className="line">Security Research —</span>
+            <span className="line">Published CVEs</span>
+          </h2>
+          <p className="cve-intro" data-fade-up>{cvesIntro}</p>
+          <div className="cve-grid">
+            {cves.map((c) => (
+              <article key={c.id} className="cve-card" data-fade-up>
+                <div className="cve-top">
+                  <span className={`cve-sev sev-${c.severity.toLowerCase()}`}>
+                    {c.severity} · CVSS {c.cvss}
+                  </span>
+                  <span className="cve-date">Published {c.published}</span>
+                </div>
+                <h3 className="cve-id">{c.id}</h3>
+                <div className="cve-product">{c.product}</div>
+                <p className="cve-flaw">{c.flaw}</p>
+                <dl className="cve-meta">
+                  <div><dt>Affected</dt><dd>{c.affected}</dd></div>
+                  <div><dt>CVSS v3.1</dt><dd>{c.cvss} — {c.severity}</dd></div>
+                  <div><dt>CVSS v4.0</dt><dd>{c.cvss4}</dd></div>
+                </dl>
+                <div className="cve-links">
+                  <a href={c.links.cve} target="_blank" rel="noopener noreferrer">CVE.org &#8599;</a>
+                  <a href={c.links.nvd} target="_blank" rel="noopener noreferrer">NVD &#8599;</a>
+                  <a href={c.links.ghsa} target="_blank" rel="noopener noreferrer">GitHub Advisory &#8599;</a>
+                </div>
+              </article>
             ))}
           </div>
         </section>
